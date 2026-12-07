@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &6632671054993503337
+--- !u!1 &7502013417789155313
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,13 +8,13 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 6572961472510447876}
-  - component: {fileID: 6377382719912685774}
-  - component: {fileID: 7206625298140542579}
-  - component: {fileID: 7912091461166277236}
-  - component: {fileID: 8202197826630684176}
-  - component: {fileID: 6893919317263917716}
-  - component: {fileID: 4487317662099997557}
+  - component: {fileID: 3115127540351941777}
+  - component: {fileID: 4912727707773813321}
+  - component: {fileID: 4496027165225810315}
+  - component: {fileID: 7733033725583345562}
+  - component: {fileID: 3402040984888952844}
+  - component: {fileID: 6780677292584107100}
+  - component: {fileID: 7922091535576672733}
   m_Layer: 8
   m_Name: MovingPlatform
   m_TagString: Untagged
@@ -22,13 +22,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &6572961472510447876
+--- !u!4 &3115127540351941777
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6632671054993503337}
+  m_GameObject: {fileID: 7502013417789155313}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -37,14 +37,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &6377382719912685774
+--- !u!212 &4912727707773813321
 SpriteRenderer:
   serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6632671054993503337}
+  m_GameObject: {fileID: 7502013417789155313}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -97,14 +97,14 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!50 &7206625298140542579
+--- !u!50 &4496027165225810315
 Rigidbody2D:
   serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6632671054993503337}
+  m_GameObject: {fileID: 7502013417789155313}
   m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
@@ -124,13 +124,13 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!61 &7912091461166277236
+--- !u!61 &7733033725583345562
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6632671054993503337}
+  m_GameObject: {fileID: 7502013417789155313}
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
@@ -170,13 +170,13 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3, y: 0.5}
   m_EdgeRadius: 0
---- !u!251 &8202197826630684176
+--- !u!251 &3402040984888952844
 PlatformEffector2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6632671054993503337}
+  m_GameObject: {fileID: 7502013417789155313}
   m_Enabled: 1
   m_UseColliderMask: 1
   m_ColliderMask:
@@ -189,25 +189,25 @@ PlatformEffector2D:
   m_UseSideFriction: 0
   m_UseSideBounce: 0
   m_SideArc: 1
---- !u!114 &6893919317263917716
+--- !u!114 &6780677292584107100
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6632671054993503337}
+  m_GameObject: {fileID: 7502013417789155313}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 40564ee223a729448b2d3b5ef1f66611, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarryPlayer
---- !u!114 &4487317662099997557
+--- !u!114 &7922091535576672733
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6632671054993503337}
+  m_GameObject: {fileID: 7502013417789155313}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 51fea705ecf206645a2810d8aef771e6, type: 3}
